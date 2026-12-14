@@ -29,3 +29,5 @@ This project demonstrates communication between multiple VLANs using a router wi
 - [Trunk Verification](Screenshots/03-Trunk-Verification.png)
 - [Router Subinterface Verification](Screenshots/04-Router-Subinterfaces.png)
 - [Inter-VLAN Communication](Screenshots/05-Inter-VLAN-Communication.png)
+
+Tools: Cisco Packet Tracer
