@@ -1,4 +1,4 @@
-# Inter-VLAN Routing using Router-on-a-Stick
+# Inter-VLAN Routing Using Router-on-a-Stick
 
 A Cisco Packet Tracer project demonstrating Inter-VLAN Routing using Router-on-a-Stick configuration.
 
@@ -19,8 +19,11 @@ This project demonstrates communication between multiple VLANs using a router wi
 
 ## Project Files
 
-- [Packet Tracer Project (.pkt)](Packet-Tracer/Inter-VLAN-Routing.pkt)
+- [Packet Tracer Project (.pkt)](Packet-Tracer/INTER-VLAN%20ROUTING%20USING%20ROUTER-ON-A-STICK.pkt)
 - [Project Report (.pdf)](Documentation/Inter-VLAN-Project-Report.pdf)
+
+## Screenshots
+
 - [Network Topology](Screenshots/01-Network-Topology.png)
 - [VLAN Verification](Screenshots/02-VLAN-Verification.png)
 - [Trunk Verification](Screenshots/03-Trunk-Verification.png)
